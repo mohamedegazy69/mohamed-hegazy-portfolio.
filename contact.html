@@ -1,0 +1,101 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact | Mohamed Hegazy</title>
+    <meta
+      name="description"
+      content="Contact Mohamed Hegazy for frontend projects, internships, and collaborations."
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script defer src="assets/js/main.js"></script>
+    <script defer src="assets/js/contact.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a class="brand" href="index.html">
+            <span class="brand-dot" aria-hidden="true"></span>
+            <span class="brand-lines">
+              <strong>Mohamed Hegazy</strong>
+              <small>Frontend Portfolio</small>
+            </span>
+          </a>
+
+          <div class="nav-actions">
+            <button id="themeToggle" class="theme-toggle" type="button" aria-pressed="false" aria-label="Switch theme">
+              <span class="icon" aria-hidden="true">MOON</span>
+              <span class="text">Dark</span>
+            </button>
+            <button id="navToggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="navLinks">
+              Menu
+            </button>
+          </div>
+        </nav>
+
+        <div id="navLinks" class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="projects.html">Projects</a>
+          <a href="skills.html">Skills</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="container">
+        <section class="intro reveal">
+          <p class="section-tag">Contact</p>
+          <h1>Tell me about your idea and timeline.</h1>
+          <p class="intro-text">I usually reply within one day for project and internship messages.</p>
+        </section>
+
+        <section class="contact-layout reveal delay-1" aria-label="Contact content">
+          <article class="panel">
+            <h2>Send message</h2>
+            <form id="contactForm" novalidate>
+              <label>
+                Name
+                <input name="name" type="text" autocomplete="name" placeholder="Your full name" />
+              </label>
+
+              <label>
+                Email
+                <input name="email" type="email" autocomplete="email" placeholder="you@example.com" />
+              </label>
+
+              <label>
+                Message
+                <textarea name="message" placeholder="Project details, goals, and required timeline"></textarea>
+              </label>
+
+              <button class="btn btn-main" type="submit">Send Message</button>
+              <div id="contactNotice" class="notice" role="status" aria-live="polite"></div>
+              <div id="contactError" class="error" role="alert"></div>
+            </form>
+          </article>
+
+          <aside class="panel">
+            <h2>Details</h2>
+            <ul class="bullet-list">
+              <li>Email: mohamed@example.com</li>
+              <li>Location: Egypt</li>
+              <li>Status: Open for frontend collaborations</li>
+            </ul>
+            <p class="note">Update the destination email in <span class="mono">assets/js/contact.js</span>.</p>
+          </aside>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-row">
+        <p>Copyright <span id="year"></span> Mohamed Hegazy</p>
+        <p class="mono">Contact</p>
+      </div>
+    </footer>
+  </body>
+</html>

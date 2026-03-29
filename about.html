@@ -1,0 +1,100 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>About | Mohamed Hegazy</title>
+    <meta
+      name="description"
+      content="About Mohamed Hegazy and his frontend development direction, process, and values."
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script defer src="assets/js/main.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a class="brand" href="index.html">
+            <span class="brand-dot" aria-hidden="true"></span>
+            <span class="brand-lines">
+              <strong>Mohamed Hegazy</strong>
+              <small>Frontend Portfolio</small>
+            </span>
+          </a>
+
+          <div class="nav-actions">
+            <button id="themeToggle" class="theme-toggle" type="button" aria-pressed="false" aria-label="Switch theme">
+              <span class="icon" aria-hidden="true">MOON</span>
+              <span class="text">Dark</span>
+            </button>
+            <button id="navToggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="navLinks">
+              Menu
+            </button>
+          </div>
+        </nav>
+
+        <div id="navLinks" class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="projects.html">Projects</a>
+          <a href="skills.html">Skills</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="container">
+        <section class="intro reveal">
+          <p class="section-tag">About</p>
+          <h1>Frontend developer focused on useful design and clean execution.</h1>
+          <p class="intro-text">
+            I enjoy turning rough ideas into polished page systems that are simple to navigate and easy to maintain.
+          </p>
+        </section>
+
+        <section class="cards reveal delay-1">
+          <article class="panel">
+            <h2>Background</h2>
+            <p>
+              I started with core web fundamentals and expanded into layout strategy, interaction design,
+              and component consistency.
+            </p>
+          </article>
+          <article class="panel">
+            <h2>Approach</h2>
+            <p>
+              I prioritize structure first, style second, then interaction polish. This keeps projects fast and readable.
+            </p>
+          </article>
+        </section>
+
+        <section class="timeline reveal delay-2" aria-label="Development timeline">
+          <article class="panel">
+            <p class="section-tag">Phase 1</p>
+            <h3>Core markup and styling</h3>
+            <p>Built strong base in semantic HTML and flexible CSS systems.</p>
+          </article>
+          <article class="panel">
+            <p class="section-tag">Phase 2</p>
+            <h3>Interactive behavior</h3>
+            <p>Added JavaScript for navigation state, forms, and page-level interactions.</p>
+          </article>
+          <article class="panel">
+            <p class="section-tag">Phase 3</p>
+            <h3>Consistency and scale</h3>
+            <p>Focused on reusable patterns and stable page architecture.</p>
+          </article>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-row">
+        <p>Copyright <span id="year"></span> Mohamed Hegazy</p>
+        <p class="mono">About</p>
+      </div>
+    </footer>
+  </body>
+</html>

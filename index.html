@@ -1,0 +1,104 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mohamed Hegazy | Portfolio</title>
+    <meta
+      name="description"
+      content="Mohamed Hegazy portfolio with focused frontend work, responsive systems, and production-ready page design."
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script defer src="assets/js/main.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a class="brand" href="index.html">
+            <span class="brand-dot" aria-hidden="true"></span>
+            <span class="brand-lines">
+              <strong>Mohamed Hegazy</strong>
+              <small>Frontend Portfolio</small>
+            </span>
+          </a>
+
+          <div class="nav-actions">
+            <button id="themeToggle" class="theme-toggle" type="button" aria-pressed="false" aria-label="Switch theme">
+              <span class="icon" aria-hidden="true">MOON</span>
+              <span class="text">Dark</span>
+            </button>
+            <button id="navToggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="navLinks">
+              Menu
+            </button>
+          </div>
+        </nav>
+
+        <div id="navLinks" class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="projects.html">Projects</a>
+          <a href="skills.html">Skills</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="container">
+        <section class="intro reveal">
+          <p class="section-tag">Available now</p>
+          <h1>Reworked portfolio with stronger structure and cleaner user flow.</h1>
+          <p class="intro-text">
+            I design and build responsive websites with clear hierarchy, practical styling systems,
+            and JavaScript interactions that support usability.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-main" href="projects.html">View Projects</a>
+            <a class="btn" href="contact.html">Book a Call</a>
+          </div>
+        </section>
+
+        <section class="stats reveal delay-1" aria-label="Highlights">
+          <article>
+            <h2>20+</h2>
+            <p>Pages and exercises built with responsive implementation.</p>
+          </article>
+          <article>
+            <h2>5</h2>
+            <p>Core pages in this portfolio design system.</p>
+          </article>
+          <article>
+            <h2>1</h2>
+            <p>Consistent visual language across desktop and mobile.</p>
+          </article>
+        </section>
+
+        <section class="split reveal delay-2" aria-label="Focus">
+          <article class="panel">
+            <p class="section-tag">What I build</p>
+            <h2>Interface-first web pages</h2>
+            <p>
+              Landing pages, portfolio websites, and structured multi-section interfaces with strong readability.
+            </p>
+          </article>
+          <article class="panel">
+            <p class="section-tag">How I deliver</p>
+            <ul class="bullet-list">
+              <li>Semantic HTML and reusable blocks</li>
+              <li>Responsive CSS and scalable spacing</li>
+              <li>JavaScript for practical interaction</li>
+            </ul>
+          </article>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-row">
+        <p>Copyright <span id="year"></span> Mohamed Hegazy</p>
+        <p class="mono">Home</p>
+      </div>
+    </footer>
+  </body>
+</html>

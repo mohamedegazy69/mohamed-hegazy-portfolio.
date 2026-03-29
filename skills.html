@@ -1,0 +1,102 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Skills | Mohamed Hegazy</title>
+    <meta
+      name="description"
+      content="Technical skills of Mohamed Hegazy in frontend development, responsive design, and workflow."
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script defer src="assets/js/main.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a class="brand" href="index.html">
+            <span class="brand-dot" aria-hidden="true"></span>
+            <span class="brand-lines">
+              <strong>Mohamed Hegazy</strong>
+              <small>Frontend Portfolio</small>
+            </span>
+          </a>
+
+          <div class="nav-actions">
+            <button id="themeToggle" class="theme-toggle" type="button" aria-pressed="false" aria-label="Switch theme">
+              <span class="icon" aria-hidden="true">MOON</span>
+              <span class="text">Dark</span>
+            </button>
+            <button id="navToggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="navLinks">
+              Menu
+            </button>
+          </div>
+        </nav>
+
+        <div id="navLinks" class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="projects.html">Projects</a>
+          <a href="skills.html">Skills</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="container">
+        <section class="intro reveal">
+          <p class="section-tag">Skills</p>
+          <h1>Frontend toolkit for production-ready pages.</h1>
+          <p class="intro-text">
+            I work with a practical stack that balances visual quality, maintainability, and speed.
+          </p>
+        </section>
+
+        <section class="skill-grid reveal delay-1" aria-label="Skill areas">
+          <article class="panel">
+            <h2>Core Frontend</h2>
+            <ul class="meter-list">
+              <li><span>HTML</span><em style="--w: 92%"></em></li>
+              <li><span>CSS</span><em style="--w: 88%"></em></li>
+              <li><span>JavaScript</span><em style="--w: 79%"></em></li>
+            </ul>
+          </article>
+
+          <article class="panel">
+            <h2>Design Execution</h2>
+            <ul class="meter-list">
+              <li><span>Responsive Systems</span><em style="--w: 90%"></em></li>
+              <li><span>Section Hierarchy</span><em style="--w: 85%"></em></li>
+              <li><span>UI Consistency</span><em style="--w: 82%"></em></li>
+            </ul>
+          </article>
+
+          <article class="panel">
+            <h2>Workflow</h2>
+            <ul class="meter-list">
+              <li><span>Git Basics</span><em style="--w: 74%"></em></li>
+              <li><span>Debugging</span><em style="--w: 78%"></em></li>
+              <li><span>Problem Solving</span><em style="--w: 80%"></em></li>
+            </ul>
+          </article>
+        </section>
+
+        <section class="cards reveal delay-2">
+          <article class="panel">
+            <h3>Supporting technologies</h3>
+            <div class="chip-row"><span>Bootstrap</span><span>SQL Basics</span><span>API Usage</span><span>Form Validation</span></div>
+          </article>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-row">
+        <p>Copyright <span id="year"></span> Mohamed Hegazy</p>
+        <p class="mono">Skills</p>
+      </div>
+    </footer>
+  </body>
+</html>
